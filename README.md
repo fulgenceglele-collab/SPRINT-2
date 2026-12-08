@@ -37,3 +37,8 @@ Groupes créés : `admin`, `dev`, `guest`. Comptes de test : `test-admin`, `test
 SGID fait hériter le groupe du répertoire aux nouveaux éléments ; il ne donne pas automatiquement le droit d'écriture de groupe sur un fichier. Le mode du fichier dépend aussi de l'application et de l'`umask`. Si les collègues doivent modifier les mêmes fichiers, vérifier que les fichiers sont créés avec l'écriture de groupe (par exemple `umask 0002`, ou ACL par défaut selon la politique retenue). Aucun test de modification croisée de fichier n'a été effectué dans cette session.
 
 ## Commande de preuve
+
+
+![Exécution du script : 10 comptes créés, 0 erreur](preuve-j2-execution.png)
+
+![ShellCheck : aucun avertissement](preuve-j2-shellcheck.png)
